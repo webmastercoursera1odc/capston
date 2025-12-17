@@ -1,0 +1,12 @@
+.landing {
+  padding-top: 120px;
+  text-align: center;
+  background-color:rgb(3, 3, 61);
+  color: aliceblue;
+}
+
+.avatar {
+  width: 160px;
+  border-radius: 100%;
+  margin-bottom: 20px;
+}
